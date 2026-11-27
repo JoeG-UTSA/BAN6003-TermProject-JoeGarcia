@@ -1,0 +1,12 @@
+check,result,status,notes
+Duplicate movieId values,0,Pass,One row per movie
+"Missing key values (movieId, tmdbId)",0,Pass,Every movie has both IDs
+Average rating outside 0.5-5.0,0,Pass,All averages are on the MovieLens scale
+Negative rating or keyword counts,0,Pass,No impossible counts
+low_rating filled for ineligible movies,0,Pass,Target stays blank below 10 ratings
+low_rating missing for eligible movies,0,Pass,Every eligible movie has a target
+Missing target (fewer than 10 ratings),6841,Documented,"Unknown, not 0; excluded from the analysis set; see low_rating dictionary notes"
+Eligible movies with no keywords,22,Documented,Excluded from the analysis set and reported separately; see has_keywords notes
+Movies at the 8-keyword maximum,3265,Documented,Curated keyword file keeps at most 8 keywords per movie; see keywords_count notes
+ABT columns without a dictionary row,0,Pass,Every ABT column has a dictionary row
+Blank data dictionary cells,0,Pass,All dictionary fields are filled
