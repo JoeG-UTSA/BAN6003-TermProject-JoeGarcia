@@ -1,0 +1,5 @@
+group,keywords,decision,reason
+identity or creator keywords,"woman director, christianity, black people, gay, homophobia",excluded from themes and model,Excluded because they describe a person's identity or a creator attribute rather than movie content
+production artifacts,"duringcreditsstinger, aftercreditsstinger, independent film, film making",left out of themes,Excluded because they are production-related artifacts rather than movie content
+unassigned,"1970s, alcohol, bravery, chaos, dream, gambling, hero, individual, millionaire, money, painting, radio, rivalry, secret, self sacrifice, suspense, television, travel",left out of themes,Unassigned because they do not fit into any existing theme
+one theme per keyword,all assigned keywords,each keyword in exactly one theme,"Ensures that each keyword belongs to a single, well-defined theme"
