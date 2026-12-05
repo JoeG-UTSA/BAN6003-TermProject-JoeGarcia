@@ -5,7 +5,7 @@ title,str,Movie title,movies_metadata.csv,Kept as-is,"Titles repeat across diffe
 release_date,datetime64[us],Release date of the movie,movies_metadata.csv,Converted from text to datetime (0 conversion failures),Context only; not used in the analysis
 release_year,int64,Release year of the movie,movies_metadata.csv,Provided in the source file; not changed,Ranges from 1902 to 2016; context only
 original_language,str,"Original language code of the movie (for example, en)",movies_metadata.csv,Kept as-is,"42 languages; context only, not a feature"
-primary_genre,str,Main genre label for the movie,movies_metadata.csv,Provided in the curated source file; not changed,Missing for 35 movies (1 eligible); not a Milestone 3 feature
+primary_genre,str,Main genre label for the movie,movies_metadata.csv,Provided in the curated source file; not changed,"Missing for 35 movies (1 eligible); context only, not a feature"
 genres_list,str,All genres listed for the movie,movies_metadata.csv,Provided in the curated source file; not changed,Missing for 35 movies (1 eligible); context only
 user_rating_count,int64,Number of user ratings for the movie,ratings.csv,Count of rating events grouped by movieId; filled with 0 for the 57 movies with no ratings,"Ranges from 0 to 341 (median 3); defines rating_eligible; known only after release, so never a feature"
 distinct_user_count,float64,Number of different users who rated the movie,ratings.csv,Number of unique userId values grouped by movieId,"Missing (not 0) for the 57 unrated movies; matches user_rating_count because each user rates a movie once; known only after release, so never a feature"
