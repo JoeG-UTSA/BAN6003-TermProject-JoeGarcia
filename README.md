@@ -3,7 +3,7 @@
 Joe Garcia | BAN 6003: Data Management and Analytics Integration | Fall 2026
 
 ## Project summary
-I studied whether the keywords attached to a movie, and 14 broader themes made by grouping those keywords, are associated with a low average audience rating (below 3.0) among 2,219 movies with at least 10 ratings. Individual keywords did no better than flagging movies at random, while the themes did somewhat better, mostly because of science fiction and technology content, but both results are weak and show association, not cause.
+I studied whether the keywords on a movie, and 14 broader themes built from them, are associated with a low average audience rating (below 3.0). Keywords did no better than chance and themes did somewhat better, mostly because of science fiction and technology content, but both results are weak and show association, not cause.
 
 ## How to run
 1. Install the packages: `python -m pip install -r requirements.txt`
